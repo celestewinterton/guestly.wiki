@@ -1,4 +1,4 @@
-## Welcome to the Guestly wiki!
+### Welcome to the Guestly wiki!
 
 An events website inspired by <a href="https://www.meetup.com/">meetup.com</a> where users can RSVP and select seating at their next wedding reception. For users planning their big day, this app is a one stop shop to view your guestlist and your seating arrangements.
 
