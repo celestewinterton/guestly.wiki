@@ -30,6 +30,10 @@
 ## Search 
 * Logged in users can search for events by venue, location, or planner name
 
+## Calendar
+* Logged in users can search for events and click results to see event details
+* Search results show events by name, venue, and city 
+
 ## README
 * Link to live site
 * Discussion of technologies used
